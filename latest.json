@@ -1,17 +1,17 @@
 {
  "android": {
-  "version": 15,
-  "file": "relay-v15.apk",
-  "sha256": "46d4a7643c8b86db4cad684144cf7fa0a5d6eae624bd850a5942ef07e859889b",
-  "size": 111011
+  "version": 16,
+  "file": "relay-v16.apk",
+  "sha256": "618b5878046760b1bbbee4be67e516a5aaf77716488e160c0d99022a9469e9ef",
+  "size": 115107
  },
  "desktop": {
-  "version": 15,
-  "file": "relay-desktop-v15.zip",
-  "sha256": "27b51866101af18e7118c841bcd2edb53727fc5291a6cd0d70c42b14e853eff0",
-  "size": 36111
+  "version": 16,
+  "file": "relay-desktop-v16.zip",
+  "sha256": "b3d49b92433ff74890832aedacb13f11a2033e2808f2cf041628d0b37db48a5f",
+  "size": 36431
  },
- "version": 15,
- "date": "2026-12-03 19:50",
- "notes": "v15: pinned chats are normal rows at the top of each category, Notes always first"
+ "version": 16,
+ "date": "2026-12-03 19:57",
+ "notes": "v16: Delete chat like WhatsApp (gone until a new message, older messages stay gone); Kill chat and Killed chats removed, only July stays gone"
 }
