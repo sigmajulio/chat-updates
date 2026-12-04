@@ -1,17 +1,17 @@
 {
  "android": {
-  "version": 14,
-  "file": "relay-v14.apk",
-  "sha256": "1357e22cb3585f9d72427ee6651ac9b6dd363067628d657f6d0167368895880d",
+  "version": 15,
+  "file": "relay-v15.apk",
+  "sha256": "46d4a7643c8b86db4cad684144cf7fa0a5d6eae624bd850a5942ef07e859889b",
   "size": 111011
  },
  "desktop": {
-  "version": 14,
-  "file": "relay-desktop-v14.zip",
-  "sha256": "ff6ef4b9709dc3cdf3d87cf07e0c6970a98ee3fcc3fd85638b111ff288ba18a4",
-  "size": 36053
+  "version": 15,
+  "file": "relay-desktop-v15.zip",
+  "sha256": "27b51866101af18e7118c841bcd2edb53727fc5291a6cd0d70c42b14e853eff0",
+  "size": 36111
  },
- "version": 14,
- "date": "2026-12-03 19:44",
- "notes": "v14: Notes (self chat) pinned in every category; phone: swipe left/right between People / Groups / Old; killed chats stay gone (desktop fix) and new chats with a killed person are killed too"
+ "version": 15,
+ "date": "2026-12-03 19:50",
+ "notes": "v15: pinned chats are normal rows at the top of each category, Notes always first"
 }
