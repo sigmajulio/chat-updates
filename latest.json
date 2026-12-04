@@ -1,17 +1,17 @@
 {
  "android": {
-  "version": 10,
-  "file": "chat-v10.apk",
-  "sha256": "0c88a1bc964a104ff89fcc66e75afcbc051ad45e83d84b857fab6146e2498f59",
-  "size": 123299
+  "version": 13,
+  "file": "relay-v13.apk",
+  "sha256": "bcb113f912048531926fa0aa6d3cb830d4b33a138ae24eb8bd6a0aa4667225c4",
+  "size": 111011
  },
  "desktop": {
-  "version": 10,
-  "file": "chat-desktop-v10.zip",
-  "sha256": "dd9eafb2777d57c7ed956f6c369037758a713eac0c70181f645a3891c6306e2e",
-  "size": 35443
+  "version": 13,
+  "file": "relay-desktop-v13.zip",
+  "sha256": "99331a4e39a24607ee05c11eb9224d36bb4706c74f9148325d9895b35fd86afd",
+  "size": 35468
  },
- "version": 10,
- "date": "2026-11-22 15:11",
- "notes": "v10: swipe gallery, offline storage, kill chat, WhatsApp calls"
+ "version": 13,
+ "date": "2026-12-03 19:29",
+ "notes": "v13: People / Groups / Old (no new messages in 42 h) categories, call button opens the phone dialer, copy and paste images, reactions only from the long-press menu; WhatsApp calling removed"
 }
