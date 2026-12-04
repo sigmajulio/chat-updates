@@ -1,17 +1,17 @@
 {
  "android": {
-  "version": 13,
-  "file": "relay-v13.apk",
-  "sha256": "bcb113f912048531926fa0aa6d3cb830d4b33a138ae24eb8bd6a0aa4667225c4",
+  "version": 14,
+  "file": "relay-v14.apk",
+  "sha256": "1357e22cb3585f9d72427ee6651ac9b6dd363067628d657f6d0167368895880d",
   "size": 111011
  },
  "desktop": {
-  "version": 13,
-  "file": "relay-desktop-v13.zip",
-  "sha256": "99331a4e39a24607ee05c11eb9224d36bb4706c74f9148325d9895b35fd86afd",
-  "size": 35468
+  "version": 14,
+  "file": "relay-desktop-v14.zip",
+  "sha256": "ff6ef4b9709dc3cdf3d87cf07e0c6970a98ee3fcc3fd85638b111ff288ba18a4",
+  "size": 36053
  },
- "version": 13,
- "date": "2026-12-03 19:29",
- "notes": "v13: People / Groups / Old (no new messages in 42 h) categories, call button opens the phone dialer, copy and paste images, reactions only from the long-press menu; WhatsApp calling removed"
+ "version": 14,
+ "date": "2026-12-03 19:44",
+ "notes": "v14: Notes (self chat) pinned in every category; phone: swipe left/right between People / Groups / Old; killed chats stay gone (desktop fix) and new chats with a killed person are killed too"
 }
