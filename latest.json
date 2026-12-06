@@ -1,17 +1,17 @@
 {
  "android": {
-  "version": 16,
-  "file": "relay-v16.apk",
-  "sha256": "618b5878046760b1bbbee4be67e516a5aaf77716488e160c0d99022a9469e9ef",
+  "version": 17,
+  "file": "relay-v17.apk",
+  "sha256": "41dc6c6abd9cb7f5122b3f2370b7bf5fb8699e05e5be317b04e914e4196d5b82",
   "size": 115107
  },
  "desktop": {
-  "version": 16,
-  "file": "relay-desktop-v16.zip",
-  "sha256": "b3d49b92433ff74890832aedacb13f11a2033e2808f2cf041628d0b37db48a5f",
-  "size": 36431
+  "version": 17,
+  "file": "relay-desktop-v17.zip",
+  "sha256": "603d9f16921a750c178c1aab0caee9b11a213568175d511291c76ec9fe9e3de4",
+  "size": 37296
  },
- "version": 16,
- "date": "2026-12-03 19:57",
- "notes": "v16: Delete chat like WhatsApp (gone until a new message, older messages stay gone); Kill chat and Killed chats removed, only July stays gone"
+ "version": 17,
+ "date": "2026-12-06 15:19",
+ "notes": "v17: WhatsApp-style time and ticks inside every message; phone: smoother swipe between People / Groups / Old (pages slide side by side); Notes setting read at every start"
 }
