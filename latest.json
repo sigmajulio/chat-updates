@@ -6,12 +6,12 @@
   "size": 123299
  },
  "desktop": {
-  "version": 17,
-  "file": "relay-desktop-v17.zip",
-  "sha256": "603d9f16921a750c178c1aab0caee9b11a213568175d511291c76ec9fe9e3de4",
-  "size": 37296
+  "version": 18,
+  "file": "relay-desktop-v18.zip",
+  "sha256": "987d255a7a52ae15f9397911ee8fdc2b327f4e7b11526b7d03e79826f31f4678",
+  "size": 42118
  },
  "version": 18,
  "date": "2026-12-07 01:25",
- "notes": "v18 (phone): voice notes / bubbles no longer squeezed; photo or file + caption in one message; every photo, video, audio, voice note and document saved in Android/media/sig.c/Relay/Media like WhatsApp; messages kept on the phone"
+ "notes": "v18: voice notes / bubbles no longer squeezed; photo or file + caption in one message; every photo, video, audio, voice note and document saved locally like WhatsApp (phone: Android/media/sig.c/Relay/Media, laptop: ~/Relay/Media); messages kept on both devices"
 }
