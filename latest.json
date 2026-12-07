@@ -1,9 +1,9 @@
 {
  "android": {
-  "version": 17,
-  "file": "relay-v17.apk",
-  "sha256": "41dc6c6abd9cb7f5122b3f2370b7bf5fb8699e05e5be317b04e914e4196d5b82",
-  "size": 115107
+  "version": 18,
+  "file": "relay-v18.apk",
+  "sha256": "7d94dfd7c2c41df91ab611a5c8d6b329fc058a058fb9307834f8917e42e51043",
+  "size": 123299
  },
  "desktop": {
   "version": 17,
@@ -11,7 +11,7 @@
   "sha256": "603d9f16921a750c178c1aab0caee9b11a213568175d511291c76ec9fe9e3de4",
   "size": 37296
  },
- "version": 17,
- "date": "2026-12-06 15:19",
- "notes": "v17: WhatsApp-style time and ticks inside every message; phone: smoother swipe between People / Groups / Old (pages slide side by side); Notes setting read at every start"
+ "version": 18,
+ "date": "2026-12-07 01:25",
+ "notes": "v18 (phone): voice notes / bubbles no longer squeezed; photo or file + caption in one message; every photo, video, audio, voice note and document saved in Android/media/sig.c/Relay/Media like WhatsApp; messages kept on the phone"
 }
