@@ -6,12 +6,12 @@
   "size": 131491
  },
  "desktop": {
-  "version": 18,
-  "file": "relay-desktop-v18.zip",
-  "sha256": "987d255a7a52ae15f9397911ee8fdc2b327f4e7b11526b7d03e79826f31f4678",
-  "size": 42118
+  "version": 19,
+  "file": "relay-desktop-v19.zip",
+  "sha256": "52c99f05a01ecaa469692f6b270fb495de52e96c1cd86ce46926400418734b38",
+  "size": 45251
  },
  "version": 19,
- "date": "2026-12-18 16:55",
- "notes": "v19 (phone): stickers \u2014 see and send WhatsApp stickers (animated ones move), sticker tray on the smile button with the stickers you sent on WhatsApp, every sticker you send is added, long-press a sticker \u2192 Add to my stickers; sound stickers show a speaker badge (their audio isn't carried by the bridge)"
+ "date": "2026-12-18 17:00",
+ "notes": "v19: stickers on both devices \u2014 see and send WhatsApp stickers (animated ones move), sticker tray on the smile button with the stickers you sent on WhatsApp, every sticker you send is added, long-press / right-click a sticker \u2192 Add to my stickers; sound stickers show a speaker badge (their audio isn't carried by the bridge)"
 }
