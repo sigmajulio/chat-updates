@@ -1,9 +1,9 @@
 {
  "android": {
-  "version": 18,
-  "file": "relay-v18.apk",
-  "sha256": "7d94dfd7c2c41df91ab611a5c8d6b329fc058a058fb9307834f8917e42e51043",
-  "size": 123299
+  "version": 19,
+  "file": "relay-v19.apk",
+  "sha256": "c30fc986bef9fdaaa3661ca26eabb1c8da19855aeccde5abc289d99b7b59ed89",
+  "size": 131491
  },
  "desktop": {
   "version": 18,
@@ -11,7 +11,7 @@
   "sha256": "987d255a7a52ae15f9397911ee8fdc2b327f4e7b11526b7d03e79826f31f4678",
   "size": 42118
  },
- "version": 18,
- "date": "2026-12-07 01:25",
- "notes": "v18: voice notes / bubbles no longer squeezed; photo or file + caption in one message; every photo, video, audio, voice note and document saved locally like WhatsApp (phone: Android/media/sig.c/Relay/Media, laptop: ~/Relay/Media); messages kept on both devices"
+ "version": 19,
+ "date": "2026-12-18 16:55",
+ "notes": "v19 (phone): stickers \u2014 see and send WhatsApp stickers (animated ones move), sticker tray on the smile button with the stickers you sent on WhatsApp, every sticker you send is added, long-press a sticker \u2192 Add to my stickers; sound stickers show a speaker badge (their audio isn't carried by the bridge)"
 }
