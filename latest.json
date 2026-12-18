@@ -1,17 +1,17 @@
 {
  "android": {
-  "version": 19,
-  "file": "relay-v19.apk",
-  "sha256": "c30fc986bef9fdaaa3661ca26eabb1c8da19855aeccde5abc289d99b7b59ed89",
+  "version": 20,
+  "file": "relay-v20.apk",
+  "sha256": "326612d10d0696cb743fef0404357da918ac396253b4e3a5d68b90986b1499fb",
   "size": 131491
  },
  "desktop": {
-  "version": 19,
-  "file": "relay-desktop-v19.zip",
-  "sha256": "52c99f05a01ecaa469692f6b270fb495de52e96c1cd86ce46926400418734b38",
-  "size": 45251
+  "version": 20,
+  "file": "relay-desktop-v20.zip",
+  "sha256": "4b75949961b8e8bf6623d9bf47e47aa72d286273ccda567a5a54792e9f37c610",
+  "size": 45271
  },
- "version": 19,
- "date": "2026-12-18 17:00",
- "notes": "v19: stickers on both devices \u2014 see and send WhatsApp stickers (animated ones move), sticker tray on the smile button with the stickers you sent on WhatsApp, every sticker you send is added, long-press / right-click a sticker \u2192 Add to my stickers; sound stickers show a speaker badge (their audio isn't carried by the bridge)"
+ "version": 20,
+ "date": "2026-12-18 17:05",
+ "notes": "v20: fixed squeezed messages and cropped stickers (any message with a reaction shrank to the reaction's width, mostly in groups); a reply to a sticker now says \"Sticker\" instead of an empty quote; the reaction chip no longer covers a sticker's time"
 }
