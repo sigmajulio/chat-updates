@@ -1,17 +1,17 @@
 {
  "android": {
-  "version": 20,
-  "file": "relay-v20.apk",
-  "sha256": "326612d10d0696cb743fef0404357da918ac396253b4e3a5d68b90986b1499fb",
+  "version": 23,
+  "file": "relay-v23.apk",
+  "sha256": "654e870935a963f55b5d923ac3089be2e62e9639caf14d79a044c3a1e080a1f2",
   "size": 131491
  },
  "desktop": {
-  "version": 20,
-  "file": "relay-desktop-v20.zip",
-  "sha256": "4b75949961b8e8bf6623d9bf47e47aa72d286273ccda567a5a54792e9f37c610",
-  "size": 45271
+  "version": 23,
+  "file": "relay-desktop-v23.zip",
+  "sha256": "010c9e17a72922fac3bb848207f917c67350d17882ebdb2fbb4a3593ca0e83e3",
+  "size": 46717
  },
- "version": 20,
- "date": "2026-12-18 17:05",
- "notes": "v20: fixed squeezed messages and cropped stickers (any message with a reaction shrank to the reaction's width, mostly in groups); a reply to a sticker now says \"Sticker\" instead of an empty quote; the reaction chip no longer covers a sticker's time"
+ "version": 23,
+ "date": "2026-12-19 11:55",
+ "notes": "v23: message points in one-on-one chats (text 1, voice note 1.5): you can send what their last reply was worth (Papá: rounded down), a free 3 pt after 1 h without sending (Papá: 1 pt after 3 h); points left shown above the message box; voice notes stop at 39 s (Papá: 19 s). Groups and Notes unchanged."
 }
