@@ -1,17 +1,17 @@
 {
  "android": {
-  "version": 24,
-  "file": "relay-v24.apk",
-  "sha256": "f90b46c926d8f89490fca78ff6e2c32cbc23ff9743fedf2a7c6ea7120643c89a",
+  "version": 25,
+  "file": "relay-v25.apk",
+  "sha256": "d6bb458fe55ac70ad991af24fb31a36880e236dccca0a384e71cdae2312edebe",
   "size": 135587
  },
  "desktop": {
-  "version": 24,
-  "file": "relay-desktop-v24.zip",
-  "sha256": "a30b17a742bd157c0e1f5439c9c55ba98969784c4e4b7e19cdd1ce7c19b4bc71",
-  "size": 47209
+  "version": 25,
+  "file": "relay-desktop-v25.zip",
+  "sha256": "48a143fbff1095f7ca84f6757383095f9d5833494d24bd472b5786399ec66325",
+  "size": 47440
  },
- "version": 24,
- "date": "2026-12-20 06:30",
- "notes": "v24: a reply is worth at most 3 pt (everyone, Papá too). Stickers and emojis in their reply add 1 pt in total if there are any (sticker or emoji-only messages are worth nothing on their own; text with an emoji = 1 + 1). Bridged stickers are no longer ignored."
+ "version": 25,
+ "date": "2026-12-20 08:05",
+ "notes": "v25: voice notes are worth 2 pt (no more half points). The sticker/emoji rule now applies to what you send too: stickers and emoji-only messages cost nothing on their own, but the first sticker or emoji since their reply costs 1 pt (a text with an emoji = 1 + 1); after that they're free until their next reply."
 }
