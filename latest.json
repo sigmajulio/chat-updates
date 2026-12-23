@@ -1,17 +1,17 @@
 {
  "android": {
-  "version": 25,
-  "file": "relay-v25.apk",
-  "sha256": "d6bb458fe55ac70ad991af24fb31a36880e236dccca0a384e71cdae2312edebe",
+  "version": 26,
+  "file": "relay-v26.apk",
+  "sha256": "af2c5f04b40db5c6b15f0ad2e682e7399dff341864e4f0d4a7948a569307656c",
   "size": 135587
  },
  "desktop": {
-  "version": 25,
-  "file": "relay-desktop-v25.zip",
-  "sha256": "48a143fbff1095f7ca84f6757383095f9d5833494d24bd472b5786399ec66325",
-  "size": 47440
+  "version": 26,
+  "file": "relay-desktop-v26.zip",
+  "sha256": "3fe7679a0092a60f573f004c11868848da7baac2a33770246e1138df7ec65569",
+  "size": 47567
  },
- "version": 25,
- "date": "2026-12-20 08:05",
- "notes": "v25: voice notes are worth 2 pt (no more half points). The sticker/emoji rule now applies to what you send too: stickers and emoji-only messages cost nothing on their own, but the first sticker or emoji since their reply costs 1 pt (a text with an emoji = 1 + 1); after that they're free until their next reply."
+ "version": 26,
+ "date": "2026-12-23 14:24",
+ "notes": "v26: relay moved to a new server (Fly.io instead of Railway). You stay signed in and nothing else changes. Older versions no longer connect."
 }
