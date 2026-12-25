@@ -1,17 +1,17 @@
 {
  "android": {
-  "version": 26,
-  "file": "relay-v26.apk",
-  "sha256": "af2c5f04b40db5c6b15f0ad2e682e7399dff341864e4f0d4a7948a569307656c",
+  "version": 27,
+  "file": "relay-v27.apk",
+  "sha256": "7140818e667922b29bb2577042a224818e6150e99271dcdd7deadeb8a9cc8791",
   "size": 135587
  },
  "desktop": {
-  "version": 26,
-  "file": "relay-desktop-v26.zip",
-  "sha256": "3fe7679a0092a60f573f004c11868848da7baac2a33770246e1138df7ec65569",
-  "size": 47567
+  "version": 27,
+  "file": "relay-desktop-v27.zip",
+  "sha256": "09ab45860ca66c215c238741e26f1944162824b899b8a6d561fa3b58f6e68c0d",
+  "size": 48595
  },
- "version": 26,
- "date": "2026-12-23 14:24",
- "notes": "v26: relay moved to a new server (Fly.io instead of Railway). You stay signed in and nothing else changes. Older versions no longer connect."
+ "version": 27,
+ "date": "2026-12-25 02:06",
+ "notes": "v27: tap the speaker on a sound sticker to play it, tap again to stop. Laptop: a voice note no longer interrupts what you play next."
 }
