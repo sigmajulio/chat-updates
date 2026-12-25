@@ -1,17 +1,17 @@
 {
  "android": {
-  "version": 27,
-  "file": "relay-v27.apk",
-  "sha256": "7140818e667922b29bb2577042a224818e6150e99271dcdd7deadeb8a9cc8791",
+  "version": 28,
+  "file": "relay-v28.apk",
+  "sha256": "565618d4413dc3ce7eb5575636b0c9b8c98ad485efbe4f370414d1b58b42bd2c",
   "size": 135587
  },
  "desktop": {
-  "version": 27,
-  "file": "relay-desktop-v27.zip",
-  "sha256": "09ab45860ca66c215c238741e26f1944162824b899b8a6d561fa3b58f6e68c0d",
-  "size": 48595
+  "version": 28,
+  "file": "relay-desktop-v28.zip",
+  "sha256": "2c70098326a3b66124122792fa3138e668acb7bcd76b8d23f36d9287b7401c9c",
+  "size": 49108
  },
- "version": 27,
- "date": "2026-12-25 02:06",
- "notes": "v27: tap the speaker on a sound sticker to play it, tap again to stop. Laptop: a voice note no longer interrupts what you play next."
+ "version": 28,
+ "date": "2026-12-25 02:13",
+ "notes": "v28: sound stickers from before Dec 25 that showed as a voice note plus a sticker are now one sticker with a speaker. v27: tap the speaker to play, tap again to stop."
 }
